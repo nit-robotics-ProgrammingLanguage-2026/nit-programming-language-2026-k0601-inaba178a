@@ -2,7 +2,7 @@
 
 int main(void)
 {
-    
+
     int n;
     if(scanf("%d", &n) != 1)
     {
@@ -13,6 +13,7 @@ int main(void)
         printf("NG");
         return 0;
     }
+    
     long long sum = 0;
     for (int i = 1; i <= n; i++)
     {
