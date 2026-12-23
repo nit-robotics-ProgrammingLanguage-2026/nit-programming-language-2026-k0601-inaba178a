@@ -2,6 +2,7 @@
 
 int main(void)
 {
+    
     int n;
     if(scanf("%d", &n) != 1)
     {
@@ -19,4 +20,5 @@ int main(void)
     }
     printf("%lld\n", sum);
     return 0;
+
 }
